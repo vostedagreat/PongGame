@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pong Game</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="pong.css"> 
+        
+    </head>
+    <body>
+        <div id="game-container">
+            <h1 class="text-3xl font-bold mb-4">Pong</h1>
+            <canvas id="pongCanvas" width="800" height="500"></canvas>
+            <div id="game-status">Press Start to Begin!</div>
+            <div class="controls">
+                <button id="startButton" class="control-button start-btn">Start</button>
+                <button id="pauseButton" class="control-button pause-btn">Pause</button>
+                <button id="twoPlayerButton" class = "control-button two-player-btn">2 Player Mode</button>
+            </div>
+        </div>
+        <script src="pong.js"></script>
+    </body>
+</html>
